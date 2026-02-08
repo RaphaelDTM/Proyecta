@@ -26,7 +26,6 @@ const Navbar = () => {
                             />
                             <span className="text-2xl font-bold">
                                 <span className="text-primary">PROYECTA</span>
-                                <span className="text-secondary"> Fundación Social</span>
                             </span>
                         </a>
                     </div>
